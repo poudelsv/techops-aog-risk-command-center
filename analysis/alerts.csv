@@ -1,0 +1,75 @@
+alert_type,severity,tail_id,station_id,detail
+CRITICAL_DEFECT_PART_STOCKOUT,High,T-02,STA-C,"Open critical defect DEF-4013 (Hydraulic leak) needs PRT-101, 0 on hand at STA-C"
+CRITICAL_DEFECT_PART_STOCKOUT,High,T-12,STA-B,"Open critical defect DEF-4070 (Hydraulic leak) needs PRT-101, 0 on hand at STA-B"
+CRITICAL_DEFECT_PART_STOCKOUT,High,T-15,STA-I,"Open critical defect DEF-4129 (Structural crack check) needs PRT-107, 0 on hand at STA-I"
+CRITICAL_DEFECT_PART_STOCKOUT,High,T-08,STA-A,"Open critical defect DEF-4131 (Landing-gear wear) needs PRT-104, 0 on hand at STA-A"
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-12,STA-E,Overdue B-check (MNT-3000) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-13,STA-K,Overdue B-check (MNT-3003) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-08,STA-C,Overdue A-check (MNT-3044) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-10,STA-L,Overdue Avionics update (MNT-3065) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-21,STA-E,Overdue Avionics update (MNT-3074) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-13,STA-L,Overdue B-check (MNT-3079) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-08,STA-H,Overdue Component replacement (MNT-3081) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-01,STA-D,Overdue Line maintenance (MNT-3083) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-21,STA-H,Overdue Line maintenance (MNT-3089) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-08,STA-D,Overdue A-check (MNT-3094) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-08,STA-L,Overdue B-check (MNT-3101) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-14,STA-H,Overdue Avionics update (MNT-3107) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-08,STA-J,Overdue Component replacement (MNT-3111) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-06,STA-J,Overdue B-check (MNT-3112) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-13,STA-A,Overdue A-check (MNT-3121) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-02,STA-G,Overdue Component replacement (MNT-3129) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-07,STA-E,Overdue A-check (MNT-3140) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-12,STA-C,Overdue Component replacement (MNT-3148) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-13,STA-D,Overdue Engine inspection (MNT-3154) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-18,STA-J,Overdue Avionics update (MNT-3155) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-22,STA-A,Overdue Line maintenance (MNT-3157) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-22,STA-I,Overdue Line maintenance (MNT-3167) on tail with prior AOG event(s)
+OVERDUE_MAINTENANCE_AOG_TAIL,High,T-05,STA-A,Overdue Component replacement (MNT-3174) on tail with prior AOG event(s)
+STATION_CONCENTRATION,Medium,,STA-A,6 high-risk tails at STA-A (avg risk 58.2)
+STATION_CONCENTRATION,Medium,,STA-B,4 high-risk tails at STA-B (avg risk 49.2)
+STATION_CONCENTRATION,Medium,,STA-C,4 high-risk tails at STA-C (avg risk 49.2)
+STATION_CONCENTRATION,Medium,,STA-E,4 high-risk tails at STA-E (avg risk 41.2)
+STATION_CONCENTRATION,Medium,,STA-F,3 high-risk tails at STA-F (avg risk 43.7)
+STATION_CONCENTRATION,Medium,,STA-G,5 high-risk tails at STA-G (avg risk 48.7)
+STATION_CONCENTRATION,Medium,,STA-H,5 high-risk tails at STA-H (avg risk 43.9)
+STATION_CONCENTRATION,Medium,,STA-I,3 high-risk tails at STA-I (avg risk 49.5)
+STATION_CONCENTRATION,Medium,,STA-K,4 high-risk tails at STA-K (avg risk 47.9)
+STATION_CONCENTRATION,Medium,,STA-L,3 high-risk tails at STA-L (avg risk 42.1)
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-12,STA-B,"PRT-101 at STA-B: 0 on hand vs reorder 4, open defect demand from 1 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-02;T-14,STA-C,"PRT-101 at STA-C: 0 on hand vs reorder 3, open defect demand from 2 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-03;T-13;T-17;T-18,STA-D,"PRT-101 at STA-D: 1 on hand vs reorder 3, open defect demand from 4 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-04;T-11;T-12;T-18,STA-E,"PRT-101 at STA-E: 1 on hand vs reorder 3, open defect demand from 4 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-14;T-20,STA-F,"PRT-101 at STA-F: 2 on hand vs reorder 3, open defect demand from 2 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-09,STA-K,"PRT-101 at STA-K: 2 on hand vs reorder 4, open defect demand from 1 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-14;T-15,STA-C,"PRT-102 at STA-C: 0 on hand vs reorder 3, open defect demand from 2 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-15;T-18;T-24,STA-D,"PRT-102 at STA-D: 2 on hand vs reorder 4, open defect demand from 3 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-17,STA-E,"PRT-102 at STA-E: 2 on hand vs reorder 3, open defect demand from 1 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-07;T-22,STA-H,"PRT-102 at STA-H: 3 on hand vs reorder 4, open defect demand from 2 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-02;T-03;T-16,STA-L,"PRT-102 at STA-L: 1 on hand vs reorder 4, open defect demand from 3 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-15,STA-C,"PRT-103 at STA-C: 2 on hand vs reorder 4, open defect demand from 1 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-10,STA-E,"PRT-103 at STA-E: 0 on hand vs reorder 3, open defect demand from 1 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-10,STA-J,"PRT-103 at STA-J: 2 on hand vs reorder 4, open defect demand from 1 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-22,STA-K,"PRT-103 at STA-K: 2 on hand vs reorder 3, open defect demand from 1 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-08,STA-A,"PRT-104 at STA-A: 0 on hand vs reorder 4, open defect demand from 1 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-02;T-03;T-21,STA-E,"PRT-104 at STA-E: 1 on hand vs reorder 2, open defect demand from 3 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-21,STA-F,"PRT-104 at STA-F: 2 on hand vs reorder 4, open defect demand from 1 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-07;T-14,STA-H,"PRT-104 at STA-H: 0 on hand vs reorder 2, open defect demand from 2 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-05,STA-B,"PRT-105 at STA-B: 0 on hand vs reorder 4, open defect demand from 1 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-19,STA-C,"PRT-105 at STA-C: 1 on hand vs reorder 2, open defect demand from 1 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-17;T-21,STA-L,"PRT-105 at STA-L: 3 on hand vs reorder 4, open defect demand from 2 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-01,STA-A,"PRT-106 at STA-A: 2 on hand vs reorder 4, open defect demand from 1 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-01;T-13,STA-B,"PRT-106 at STA-B: 1 on hand vs reorder 3, open defect demand from 2 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-18,STA-D,"PRT-106 at STA-D: 2 on hand vs reorder 4, open defect demand from 1 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-20;T-24,STA-F,"PRT-106 at STA-F: 0 on hand vs reorder 2, open defect demand from 2 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-10,STA-I,"PRT-106 at STA-I: 1 on hand vs reorder 2, open defect demand from 1 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-02,STA-A,"PRT-107 at STA-A: 1 on hand vs reorder 2, open defect demand from 1 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-15,STA-C,"PRT-107 at STA-C: 1 on hand vs reorder 4, open defect demand from 1 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-06;T-11,STA-H,"PRT-107 at STA-H: 2 on hand vs reorder 4, open defect demand from 2 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-15,STA-I,"PRT-107 at STA-I: 0 on hand vs reorder 3, open defect demand from 1 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-13;T-19;T-24,STA-K,"PRT-107 at STA-K: 1 on hand vs reorder 3, open defect demand from 3 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-02;T-22,STA-A,"PRT-108 at STA-A: 1 on hand vs reorder 2, open defect demand from 2 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-02;T-20;T-21,STA-E,"PRT-108 at STA-E: 1 on hand vs reorder 4, open defect demand from 3 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-10;T-11,STA-G,"PRT-108 at STA-G: 2 on hand vs reorder 3, open defect demand from 2 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-01;T-22,STA-H,"PRT-108 at STA-H: 0 on hand vs reorder 2, open defect demand from 2 tail(s)"
+PART_BELOW_REORDER_OPEN_DEMAND,Medium,T-02;T-17,STA-I,"PRT-108 at STA-I: 1 on hand vs reorder 3, open defect demand from 2 tail(s)"

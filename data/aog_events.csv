@@ -1,0 +1,37 @@
+aog_id,event_date,tail_id,station_id,cause,grounded_hours,status
+AOG-5000,2026-05-08,T-21,STA-B,Defect awaiting part,4.0,Resolved
+AOG-5001,2026-02-14,T-15,STA-E,Defect awaiting maintenance slot,40.5,Resolved
+AOG-5002,2026-02-03,T-22,STA-A,Defect awaiting maintenance slot,29.5,Resolved
+AOG-5003,2026-04-15,T-18,STA-C,Crew/ops constraint,16.2,Resolved
+AOG-5004,2026-04-21,T-08,STA-C,Defect awaiting maintenance slot,12.5,Ongoing
+AOG-5005,2026-05-07,T-07,STA-E,Part stockout,43.9,Resolved
+AOG-5006,2026-05-15,T-15,STA-K,Maintenance overrun,72.0,Resolved
+AOG-5007,2026-04-20,T-12,STA-I,Maintenance overrun,8.5,Resolved
+AOG-5008,2026-06-25,T-05,STA-B,Crew/ops constraint,49.0,Resolved
+AOG-5009,2026-02-10,T-01,STA-K,Crew/ops constraint,40.9,Resolved
+AOG-5010,2026-02-22,T-23,STA-B,Maintenance overrun,27.7,Ongoing
+AOG-5011,2026-05-25,T-03,STA-I,Defect awaiting maintenance slot,16.0,Resolved
+AOG-5012,2026-06-13,T-03,STA-L,Defect awaiting maintenance slot,35.8,Resolved
+AOG-5013,2026-03-06,T-13,STA-H,Maintenance overrun,32.1,Resolved
+AOG-5014,2026-06-23,T-22,STA-K,Defect awaiting maintenance slot,28.5,Resolved
+AOG-5015,2026-02-10,T-13,STA-F,Defect awaiting part,24.1,Resolved
+AOG-5016,2026-01-20,T-20,STA-L,Maintenance overrun,25.1,Resolved
+AOG-5017,2026-04-24,T-07,STA-E,Maintenance overrun,22.1,Resolved
+AOG-5018,2026-04-23,T-10,STA-K,Maintenance overrun,16.8,Resolved
+AOG-5019,2026-03-01,T-14,STA-K,Crew/ops constraint,22.0,Resolved
+AOG-5020,2026-06-02,T-21,STA-E,Defect awaiting part,39.1,Ongoing
+AOG-5021,2026-03-07,T-22,STA-B,Defect awaiting part,12.9,Resolved
+AOG-5022,2026-06-20,T-12,STA-L,Defect awaiting part,5.9,Resolved
+AOG-5023,2026-03-14,T-09,STA-I,Defect awaiting part,37.5,Resolved
+AOG-5024,2026-06-21,T-11,STA-L,Crew/ops constraint,24.1,Resolved
+AOG-5025,2026-04-22,T-02,STA-K,Maintenance overrun,4.0,Resolved
+AOG-5026,2026-05-09,T-05,STA-H,Maintenance overrun,47.0,Resolved
+AOG-5027,2026-05-09,T-06,STA-K,Maintenance overrun,31.9,Resolved
+AOG-5028,2026-06-10,T-02,STA-C,Defect awaiting maintenance slot,22.5,Resolved
+AOG-5029,2026-06-16,T-22,STA-L,Part stockout,31.1,Resolved
+AOG-5030,2026-06-12,T-08,STA-A,Crew/ops constraint,23.3,Resolved
+AOG-5031,2026-05-19,T-05,STA-L,Maintenance overrun,19.0,Resolved
+AOG-5032,2026-06-22,T-21,STA-B,Crew/ops constraint,4.0,Resolved
+AOG-5033,2026-01-23,T-15,STA-G,Maintenance overrun,41.2,Resolved
+AOG-5034,2026-03-07,T-12,STA-H,Maintenance overrun,54.7,Resolved
+AOG-5035,2026-02-11,T-10,STA-H,Defect awaiting part,34.0,Resolved

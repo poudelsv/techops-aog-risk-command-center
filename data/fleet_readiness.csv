@@ -1,0 +1,25 @@
+tail_id,fleet_type,base_station,readiness_pct,status,cycles_since_check
+T-01,Widebody-A,STA-F,94,Available,44
+T-02,Narrowbody-B,STA-B,85,In maintenance,318
+T-03,Narrowbody-A,STA-A,88,In maintenance,64
+T-04,Narrowbody-A,STA-G,89,In maintenance,302
+T-05,Narrowbody-A,STA-G,91,Available,134
+T-06,Widebody-A,STA-K,83,In maintenance,319
+T-07,Narrowbody-A,STA-G,69,In maintenance,305
+T-08,Widebody-A,STA-C,86,In maintenance,80
+T-09,Narrowbody-A,STA-J,87,In maintenance,317
+T-10,Narrowbody-A,STA-J,93,Available,300
+T-11,Widebody-A,STA-L,58,AOG,125
+T-12,Narrowbody-B,STA-H,95,Available,258
+T-13,Narrowbody-B,STA-J,93,Available,147
+T-14,Narrowbody-A,STA-C,89,In maintenance,314
+T-15,Widebody-A,STA-E,92,Available,249
+T-16,Narrowbody-A,STA-E,84,In maintenance,282
+T-17,Narrowbody-A,STA-G,76,In maintenance,270
+T-18,Narrowbody-A,STA-G,97,Available,411
+T-19,Narrowbody-B,STA-I,92,Available,375
+T-20,Narrowbody-A,STA-F,96,Available,450
+T-21,Widebody-A,STA-B,97,Available,360
+T-22,Narrowbody-B,STA-B,99,Available,351
+T-23,Narrowbody-B,STA-J,96,Available,386
+T-24,Narrowbody-A,STA-G,93,Available,256

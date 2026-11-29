@@ -1,0 +1,13 @@
+station_id,tails_at_risk,high_risk_tails,avg_risk_score,risk_band
+STA-A,8,6,58.2,Medium
+STA-B,10,4,49.2,Medium
+STA-C,8,4,49.2,Medium
+STA-D,8,1,43.3,Medium
+STA-E,15,4,41.2,Medium
+STA-F,8,3,43.7,Medium
+STA-G,13,5,48.7,Medium
+STA-H,10,5,43.9,Medium
+STA-I,7,3,49.5,Medium
+STA-J,8,1,38.7,Medium
+STA-K,11,4,47.9,Medium
+STA-L,12,3,42.1,Medium

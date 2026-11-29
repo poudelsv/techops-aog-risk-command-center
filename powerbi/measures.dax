@@ -1,0 +1,12 @@
+-- Power BI DAX measures (paste into a model built on risk_scores.csv /
+-- station_risk.csv / aog_events.csv / alerts.csv / parts_inventory.csv)
+-- Mean AOG Risk Score = AVERAGE(risk_scores[risk_score])
+-- High Risk Tails = COUNTROWS(FILTER(risk_scores, risk_scores[risk_band] = "High"))
+-- Total Grounded Hours = SUM(aog_events[grounded_hours])
+-- AOG Event Count = COUNTROWS(aog_events)
+-- Avg Grounded Hours per Event = DIVIDE([Total Grounded Hours], [AOG Event Count])
+-- Open Critical Defects = COUNTROWS(FILTER(defects, defects[severity] = "Critical" && defects[status] IN {"Open", "In progress"}))
+-- High Severity Blockers = COUNTROWS(FILTER(alerts, alerts[severity] = "High"))
+-- Parts Below Reorder = COUNTROWS(FILTER(parts_inventory, parts_inventory[on_hand] < parts_inventory[reorder_level]))
+-- Stockout Rate = DIVIDE(COUNTROWS(FILTER(parts_inventory, parts_inventory[on_hand] = 0)), COUNTROWS(parts_inventory))
+-- Station Avg Risk = AVERAGE(station_risk[avg_risk_score])

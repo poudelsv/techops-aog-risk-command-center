@@ -1,0 +1,181 @@
+maintenance_id,record_date,tail_id,maintenance_type,station_id,status,overdue,hours_required
+MNT-3000,2026-05-04,T-12,B-check,STA-E,Completed,Yes,17
+MNT-3001,2026-04-03,T-13,Component replacement,STA-I,Completed,No,19
+MNT-3002,2026-05-09,T-05,Component replacement,STA-F,Completed,No,45
+MNT-3003,2026-02-03,T-13,B-check,STA-K,Completed,Yes,2
+MNT-3004,2026-02-09,T-16,Engine inspection,STA-G,Deferred,Yes,41
+MNT-3005,2026-02-23,T-19,Line maintenance,STA-K,Completed,No,45
+MNT-3006,2026-04-28,T-24,A-check,STA-G,Completed,No,27
+MNT-3007,2026-01-16,T-13,Component replacement,STA-D,Completed,No,6
+MNT-3008,2026-02-04,T-07,Component replacement,STA-B,Completed,No,2
+MNT-3009,2026-05-04,T-19,B-check,STA-B,Completed,No,15
+MNT-3010,2026-02-21,T-20,Component replacement,STA-J,Completed,No,25
+MNT-3011,2026-01-28,T-16,A-check,STA-H,Completed,No,32
+MNT-3012,2026-01-05,T-16,Line maintenance,STA-L,Completed,No,18
+MNT-3013,2026-02-17,T-16,Avionics update,STA-I,Completed,No,25
+MNT-3014,2026-05-01,T-05,Avionics update,STA-K,Completed,No,7
+MNT-3015,2026-05-12,T-23,Line maintenance,STA-D,Completed,No,36
+MNT-3016,2026-03-21,T-18,Engine inspection,STA-D,Completed,No,17
+MNT-3017,2026-02-07,T-13,Avionics update,STA-L,Completed,No,3
+MNT-3018,2026-04-09,T-01,Line maintenance,STA-F,Completed,No,30
+MNT-3019,2026-03-03,T-24,Line maintenance,STA-H,Completed,Yes,23
+MNT-3020,2026-05-20,T-07,Component replacement,STA-K,Completed,No,24
+MNT-3021,2026-06-04,T-21,A-check,STA-D,Completed,No,32
+MNT-3022,2026-06-11,T-06,Component replacement,STA-L,Completed,No,27
+MNT-3023,2026-06-03,T-15,Component replacement,STA-C,Completed,No,12
+MNT-3024,2026-02-19,T-05,A-check,STA-C,Completed,No,41
+MNT-3025,2026-06-12,T-20,Component replacement,STA-C,Completed,No,3
+MNT-3026,2026-06-04,T-01,Avionics update,STA-L,Completed,No,10
+MNT-3027,2026-02-01,T-14,B-check,STA-I,Completed,No,17
+MNT-3028,2026-03-18,T-19,Line maintenance,STA-A,Completed,No,24
+MNT-3029,2026-05-27,T-15,Avionics update,STA-I,Completed,No,10
+MNT-3030,2026-05-17,T-18,B-check,STA-C,Completed,No,40
+MNT-3031,2026-02-05,T-01,B-check,STA-B,Completed,No,37
+MNT-3032,2026-06-17,T-02,Line maintenance,STA-I,Completed,No,32
+MNT-3033,2026-01-08,T-04,Engine inspection,STA-B,Completed,No,34
+MNT-3034,2026-01-25,T-15,Engine inspection,STA-J,Completed,No,34
+MNT-3035,2026-02-23,T-20,Engine inspection,STA-I,Completed,No,32
+MNT-3036,2026-06-17,T-17,B-check,STA-D,Completed,No,30
+MNT-3037,2026-01-13,T-05,Component replacement,STA-K,Completed,No,17
+MNT-3038,2026-02-22,T-14,A-check,STA-C,Completed,No,47
+MNT-3039,2026-03-05,T-21,Avionics update,STA-H,Completed,No,16
+MNT-3040,2026-04-16,T-24,A-check,STA-D,Completed,No,12
+MNT-3041,2026-05-13,T-23,Component replacement,STA-F,Completed,No,22
+MNT-3042,2026-03-01,T-03,Avionics update,STA-H,Completed,No,47
+MNT-3043,2026-03-17,T-01,Component replacement,STA-B,Completed,No,9
+MNT-3044,2026-01-09,T-08,A-check,STA-C,Deferred,Yes,10
+MNT-3045,2026-03-13,T-14,Avionics update,STA-I,Completed,No,38
+MNT-3046,2026-03-03,T-16,Avionics update,STA-L,Completed,Yes,29
+MNT-3047,2026-01-21,T-03,Line maintenance,STA-B,Completed,No,40
+MNT-3048,2026-03-28,T-08,A-check,STA-F,Completed,No,37
+MNT-3049,2026-05-05,T-14,Line maintenance,STA-D,Completed,No,9
+MNT-3050,2026-01-06,T-06,Line maintenance,STA-K,Completed,No,21
+MNT-3051,2026-03-15,T-17,B-check,STA-E,Completed,No,24
+MNT-3052,2026-01-01,T-01,Line maintenance,STA-I,Completed,No,14
+MNT-3053,2026-02-15,T-17,Component replacement,STA-K,Completed,No,29
+MNT-3054,2026-05-27,T-22,Component replacement,STA-E,Completed,No,46
+MNT-3055,2026-03-07,T-07,B-check,STA-C,Completed,No,27
+MNT-3056,2026-02-01,T-12,A-check,STA-E,Completed,No,29
+MNT-3057,2026-01-22,T-06,A-check,STA-K,Completed,No,20
+MNT-3058,2026-06-10,T-20,B-check,STA-C,Completed,No,19
+MNT-3059,2026-03-12,T-15,A-check,STA-I,Completed,No,22
+MNT-3060,2026-03-07,T-08,A-check,STA-F,Completed,No,26
+MNT-3061,2026-03-17,T-03,Component replacement,STA-I,Completed,No,2
+MNT-3062,2026-01-05,T-03,Line maintenance,STA-G,Completed,No,3
+MNT-3063,2026-06-08,T-10,Line maintenance,STA-I,Completed,No,11
+MNT-3064,2026-05-13,T-22,Avionics update,STA-H,Completed,No,11
+MNT-3065,2026-05-21,T-10,Avionics update,STA-L,Deferred,Yes,48
+MNT-3066,2026-02-17,T-23,Engine inspection,STA-A,Completed,No,45
+MNT-3067,2026-06-23,T-19,Avionics update,STA-D,Completed,No,7
+MNT-3068,2026-02-21,T-01,A-check,STA-G,Completed,No,30
+MNT-3069,2026-06-01,T-18,A-check,STA-I,Completed,No,45
+MNT-3070,2026-03-01,T-08,Component replacement,STA-L,Completed,No,34
+MNT-3071,2026-06-17,T-18,A-check,STA-H,Completed,No,18
+MNT-3072,2026-02-24,T-03,Line maintenance,STA-K,Completed,No,31
+MNT-3073,2026-01-16,T-16,Component replacement,STA-A,Completed,No,41
+MNT-3074,2026-02-03,T-21,Avionics update,STA-E,Deferred,Yes,41
+MNT-3075,2026-01-16,T-19,B-check,STA-K,Completed,No,8
+MNT-3076,2026-06-16,T-23,B-check,STA-E,Completed,No,31
+MNT-3077,2026-01-18,T-15,Component replacement,STA-B,Completed,No,32
+MNT-3078,2026-04-03,T-01,Line maintenance,STA-H,Completed,No,19
+MNT-3079,2026-02-03,T-13,B-check,STA-L,Deferred,Yes,25
+MNT-3080,2026-06-17,T-05,Engine inspection,STA-L,Completed,No,25
+MNT-3081,2026-04-13,T-08,Component replacement,STA-H,Deferred,Yes,27
+MNT-3082,2026-02-14,T-10,Avionics update,STA-B,Completed,No,23
+MNT-3083,2026-03-27,T-01,Line maintenance,STA-D,Completed,Yes,20
+MNT-3084,2026-01-13,T-09,Line maintenance,STA-J,Completed,No,6
+MNT-3085,2026-03-28,T-12,Component replacement,STA-A,Completed,No,44
+MNT-3086,2026-02-08,T-10,Avionics update,STA-F,Completed,No,14
+MNT-3087,2026-01-26,T-12,Component replacement,STA-I,Completed,No,37
+MNT-3088,2026-01-02,T-07,Avionics update,STA-J,Completed,No,10
+MNT-3089,2026-04-02,T-21,Line maintenance,STA-H,Deferred,Yes,23
+MNT-3090,2026-03-24,T-10,Line maintenance,STA-E,Completed,No,27
+MNT-3091,2026-03-16,T-21,B-check,STA-B,Completed,No,12
+MNT-3092,2026-01-07,T-21,B-check,STA-H,Completed,No,37
+MNT-3093,2026-03-25,T-08,Component replacement,STA-I,Completed,No,14
+MNT-3094,2026-02-11,T-08,A-check,STA-D,Deferred,Yes,18
+MNT-3095,2026-01-24,T-19,B-check,STA-L,Completed,No,35
+MNT-3096,2026-03-11,T-07,Component replacement,STA-J,Completed,No,25
+MNT-3097,2026-05-17,T-05,Avionics update,STA-D,Completed,No,7
+MNT-3098,2026-04-13,T-09,B-check,STA-E,Completed,No,3
+MNT-3099,2026-04-23,T-05,A-check,STA-H,Completed,No,2
+MNT-3100,2026-05-28,T-03,Component replacement,STA-D,Completed,No,8
+MNT-3101,2026-02-17,T-08,B-check,STA-L,Deferred,Yes,7
+MNT-3102,2026-01-26,T-18,A-check,STA-A,Completed,No,43
+MNT-3103,2026-02-21,T-23,Line maintenance,STA-G,Completed,No,46
+MNT-3104,2026-01-10,T-04,A-check,STA-D,Completed,No,26
+MNT-3105,2026-05-01,T-09,B-check,STA-H,Completed,No,19
+MNT-3106,2026-02-16,T-11,Avionics update,STA-D,Completed,No,3
+MNT-3107,2026-06-10,T-14,Avionics update,STA-H,Deferred,Yes,7
+MNT-3108,2026-06-14,T-09,B-check,STA-A,Completed,No,46
+MNT-3109,2026-04-12,T-11,Avionics update,STA-A,Completed,No,20
+MNT-3110,2026-01-07,T-24,Engine inspection,STA-E,Completed,No,14
+MNT-3111,2026-02-09,T-08,Component replacement,STA-J,Deferred,Yes,41
+MNT-3112,2026-04-14,T-06,B-check,STA-J,Completed,Yes,27
+MNT-3113,2026-01-20,T-02,B-check,STA-L,Completed,No,5
+MNT-3114,2026-04-23,T-06,Component replacement,STA-B,Completed,No,12
+MNT-3115,2026-02-21,T-11,B-check,STA-A,Completed,No,21
+MNT-3116,2026-04-27,T-22,Avionics update,STA-H,Completed,No,12
+MNT-3117,2026-01-09,T-04,A-check,STA-B,Completed,No,37
+MNT-3118,2026-03-25,T-07,Component replacement,STA-G,Completed,No,7
+MNT-3119,2026-04-07,T-02,Avionics update,STA-H,Completed,No,14
+MNT-3120,2026-06-16,T-11,Line maintenance,STA-D,Completed,No,42
+MNT-3121,2026-04-02,T-13,A-check,STA-A,Deferred,Yes,14
+MNT-3122,2026-05-11,T-24,A-check,STA-J,Completed,No,4
+MNT-3123,2026-06-23,T-09,Avionics update,STA-E,Completed,No,2
+MNT-3124,2026-06-03,T-24,Engine inspection,STA-B,Completed,No,32
+MNT-3125,2026-04-26,T-23,Component replacement,STA-H,Completed,No,10
+MNT-3126,2026-01-26,T-16,B-check,STA-L,Completed,No,11
+MNT-3127,2026-03-28,T-20,B-check,STA-J,Completed,No,7
+MNT-3128,2026-04-25,T-17,B-check,STA-B,Completed,No,43
+MNT-3129,2026-05-18,T-02,Component replacement,STA-G,Completed,Yes,6
+MNT-3130,2026-01-07,T-09,Engine inspection,STA-L,Completed,No,30
+MNT-3131,2026-02-14,T-06,B-check,STA-K,Completed,No,17
+MNT-3132,2026-06-25,T-24,Engine inspection,STA-E,Completed,No,20
+MNT-3133,2026-03-12,T-09,Engine inspection,STA-D,Completed,No,30
+MNT-3134,2026-02-08,T-08,B-check,STA-J,Completed,No,14
+MNT-3135,2026-04-09,T-11,A-check,STA-D,Completed,No,43
+MNT-3136,2026-04-02,T-04,Avionics update,STA-D,Deferred,Yes,25
+MNT-3137,2026-02-04,T-02,Line maintenance,STA-J,Completed,No,14
+MNT-3138,2026-05-28,T-03,Line maintenance,STA-E,Completed,No,44
+MNT-3139,2026-06-20,T-01,A-check,STA-J,Completed,No,24
+MNT-3140,2026-03-11,T-07,A-check,STA-E,Completed,Yes,40
+MNT-3141,2026-02-27,T-24,Avionics update,STA-G,Completed,No,45
+MNT-3142,2026-05-10,T-12,B-check,STA-H,Completed,No,37
+MNT-3143,2026-04-04,T-16,A-check,STA-C,Completed,No,42
+MNT-3144,2026-06-06,T-18,A-check,STA-G,Completed,No,20
+MNT-3145,2026-04-02,T-22,Line maintenance,STA-F,Completed,No,28
+MNT-3146,2026-03-21,T-14,A-check,STA-G,Completed,No,15
+MNT-3147,2026-02-14,T-01,Component replacement,STA-G,Completed,No,38
+MNT-3148,2026-02-05,T-12,Component replacement,STA-C,Deferred,Yes,7
+MNT-3149,2026-03-24,T-19,Engine inspection,STA-F,Deferred,Yes,12
+MNT-3150,2026-01-04,T-17,B-check,STA-D,Completed,No,21
+MNT-3151,2026-04-11,T-05,A-check,STA-K,Completed,No,26
+MNT-3152,2026-05-23,T-03,Avionics update,STA-D,Completed,No,41
+MNT-3153,2026-02-27,T-13,Engine inspection,STA-D,Completed,No,4
+MNT-3154,2026-02-13,T-13,Engine inspection,STA-D,Completed,Yes,4
+MNT-3155,2026-01-22,T-18,Avionics update,STA-J,Deferred,Yes,37
+MNT-3156,2026-06-14,T-21,Line maintenance,STA-G,Completed,No,26
+MNT-3157,2026-04-17,T-22,Line maintenance,STA-A,Deferred,Yes,31
+MNT-3158,2026-05-25,T-08,Component replacement,STA-H,Completed,No,27
+MNT-3159,2026-02-12,T-04,A-check,STA-H,Completed,No,34
+MNT-3160,2026-01-02,T-17,Avionics update,STA-L,Deferred,Yes,48
+MNT-3161,2026-01-25,T-17,A-check,STA-K,Completed,No,10
+MNT-3162,2026-05-24,T-01,A-check,STA-D,Completed,No,10
+MNT-3163,2026-02-22,T-16,Line maintenance,STA-B,Completed,No,24
+MNT-3164,2026-02-11,T-20,Line maintenance,STA-H,Completed,No,11
+MNT-3165,2026-04-07,T-09,Engine inspection,STA-I,Completed,No,17
+MNT-3166,2026-01-07,T-11,Line maintenance,STA-K,Completed,No,19
+MNT-3167,2026-04-06,T-22,Line maintenance,STA-I,Completed,Yes,42
+MNT-3168,2026-05-17,T-12,Component replacement,STA-B,Completed,No,18
+MNT-3169,2026-04-24,T-18,Avionics update,STA-F,Completed,No,38
+MNT-3170,2026-03-25,T-05,Line maintenance,STA-C,Completed,No,41
+MNT-3171,2026-03-27,T-24,A-check,STA-K,Completed,No,39
+MNT-3172,2026-06-01,T-22,Line maintenance,STA-A,Completed,No,16
+MNT-3173,2026-05-21,T-05,Line maintenance,STA-F,Completed,No,5
+MNT-3174,2026-02-20,T-05,Component replacement,STA-A,Completed,Yes,38
+MNT-3175,2026-01-17,T-12,Line maintenance,STA-G,Completed,No,39
+MNT-3176,2026-02-07,T-10,Engine inspection,STA-H,Completed,No,12
+MNT-3177,2026-02-23,T-05,A-check,STA-B,Completed,No,42
+MNT-3178,2026-03-13,T-05,Avionics update,STA-A,Completed,No,43
+MNT-3179,2026-05-21,T-18,Line maintenance,STA-I,Completed,No,48

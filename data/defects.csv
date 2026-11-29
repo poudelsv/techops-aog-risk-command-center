@@ -1,0 +1,161 @@
+defect_id,report_date,tail_id,defect_type,severity,required_part,status,station_id
+DEF-4000,2026-01-02,T-16,Landing-gear wear,Critical,PRT-104,Open,STA-I
+DEF-4001,2026-02-02,T-01,APU fault,Major,PRT-106,Open,STA-A
+DEF-4002,2026-02-17,T-20,Landing-gear wear,Critical,PRT-104,Closed,STA-J
+DEF-4003,2026-06-02,T-06,Cabin system fault,Critical,PRT-108,Closed,STA-L
+DEF-4004,2026-04-24,T-18,Hydraulic leak,Major,PRT-101,Closed,STA-B
+DEF-4005,2026-01-09,T-24,Structural crack check,Critical,PRT-107,Open,STA-K
+DEF-4006,2026-06-23,T-02,Avionics fault,Major,PRT-102,In progress,STA-L
+DEF-4007,2026-06-14,T-02,Cabin system fault,Minor,PRT-108,In progress,STA-E
+DEF-4008,2026-05-01,T-21,Landing-gear wear,Critical,PRT-104,Open,STA-E
+DEF-4009,2026-06-11,T-08,Landing-gear wear,Minor,PRT-104,Open,STA-G
+DEF-4010,2026-06-23,T-11,Landing-gear wear,Major,PRT-104,Closed,STA-H
+DEF-4011,2026-04-24,T-17,Hydraulic leak,Minor,PRT-101,Open,STA-J
+DEF-4012,2026-05-03,T-10,Landing-gear wear,Major,PRT-104,Open,STA-C
+DEF-4013,2026-05-06,T-02,Hydraulic leak,Critical,PRT-101,In progress,STA-C
+DEF-4014,2026-02-23,T-23,Hydraulic leak,Critical,PRT-101,Open,STA-L
+DEF-4015,2026-05-25,T-03,Hydraulic leak,Critical,PRT-101,In progress,STA-D
+DEF-4016,2026-06-13,T-18,Avionics fault,Minor,PRT-102,Open,STA-D
+DEF-4017,2026-01-28,T-07,Landing-gear wear,Critical,PRT-104,Open,STA-K
+DEF-4018,2026-02-04,T-21,Cabin system fault,Major,PRT-108,Open,STA-E
+DEF-4019,2026-01-12,T-11,Fuel system fault,Major,PRT-105,In progress,STA-E
+DEF-4020,2026-05-17,T-02,Fuel system fault,Minor,PRT-105,Closed,STA-E
+DEF-4021,2026-01-14,T-20,Hydraulic leak,Minor,PRT-101,Open,STA-F
+DEF-4022,2026-02-23,T-16,Hydraulic leak,Major,PRT-101,Open,STA-J
+DEF-4023,2026-05-07,T-10,Engine vibration,Major,PRT-103,In progress,STA-A
+DEF-4024,2026-04-23,T-01,Fuel system fault,Major,PRT-105,Open,STA-H
+DEF-4025,2026-05-09,T-19,Fuel system fault,Minor,PRT-105,Open,STA-E
+DEF-4026,2026-01-21,T-07,Landing-gear wear,Major,PRT-104,Open,STA-H
+DEF-4027,2026-03-04,T-23,Avionics fault,Minor,PRT-102,Closed,STA-G
+DEF-4028,2026-06-01,T-24,Avionics fault,Major,PRT-102,In progress,STA-D
+DEF-4029,2026-05-17,T-10,Cabin system fault,Major,PRT-108,Open,STA-G
+DEF-4030,2026-02-18,T-21,Landing-gear wear,Minor,PRT-104,Open,STA-F
+DEF-4031,2026-04-22,T-19,Fuel system fault,Major,PRT-105,In progress,STA-C
+DEF-4032,2026-03-19,T-15,Structural crack check,Minor,PRT-107,Open,STA-C
+DEF-4033,2026-06-08,T-11,Structural crack check,Minor,PRT-107,Open,STA-E
+DEF-4034,2026-02-24,T-10,Engine vibration,Minor,PRT-103,In progress,STA-J
+DEF-4035,2026-03-07,T-17,Fuel system fault,Critical,PRT-105,In progress,STA-L
+DEF-4036,2026-01-07,T-04,Engine vibration,Minor,PRT-103,Closed,STA-C
+DEF-4037,2026-04-09,T-05,Cabin system fault,Minor,PRT-108,Open,STA-B
+DEF-4038,2026-04-15,T-21,Avionics fault,Major,PRT-102,Open,STA-A
+DEF-4039,2026-05-21,T-13,APU fault,Minor,PRT-106,In progress,STA-H
+DEF-4040,2026-06-13,T-01,Engine vibration,Major,PRT-103,Open,STA-L
+DEF-4041,2026-05-24,T-08,APU fault,Minor,PRT-106,Closed,STA-D
+DEF-4042,2026-06-04,T-22,Landing-gear wear,Minor,PRT-104,Closed,STA-G
+DEF-4043,2026-01-14,T-11,Cabin system fault,Minor,PRT-108,Open,STA-G
+DEF-4044,2026-04-16,T-23,Engine vibration,Major,PRT-103,Closed,STA-A
+DEF-4045,2026-06-28,T-20,APU fault,Major,PRT-106,Open,STA-K
+DEF-4046,2026-04-04,T-11,Hydraulic leak,Major,PRT-101,Open,STA-E
+DEF-4047,2026-02-17,T-18,Landing-gear wear,Critical,PRT-104,In progress,STA-B
+DEF-4048,2026-06-16,T-19,Structural crack check,Major,PRT-107,Open,STA-K
+DEF-4049,2026-04-07,T-12,Fuel system fault,Major,PRT-105,Open,STA-G
+DEF-4050,2026-05-12,T-17,Avionics fault,Minor,PRT-102,Open,STA-E
+DEF-4051,2026-01-03,T-09,APU fault,Major,PRT-106,Closed,STA-G
+DEF-4052,2026-01-08,T-21,Fuel system fault,Major,PRT-105,In progress,STA-L
+DEF-4053,2026-04-15,T-13,Landing-gear wear,Minor,PRT-104,Open,STA-C
+DEF-4054,2026-06-07,T-05,Avionics fault,Minor,PRT-102,Closed,STA-K
+DEF-4055,2026-02-12,T-18,Landing-gear wear,Minor,PRT-104,Closed,STA-H
+DEF-4056,2026-04-12,T-10,Engine vibration,Minor,PRT-103,Open,STA-E
+DEF-4057,2026-04-22,T-23,APU fault,Minor,PRT-106,Open,STA-H
+DEF-4058,2026-06-10,T-01,Cabin system fault,Major,PRT-108,In progress,STA-H
+DEF-4059,2026-01-22,T-16,APU fault,Minor,PRT-106,In progress,STA-C
+DEF-4060,2026-05-11,T-10,APU fault,Critical,PRT-106,Open,STA-I
+DEF-4061,2026-02-03,T-12,Hydraulic leak,Minor,PRT-101,In progress,STA-E
+DEF-4062,2026-02-06,T-20,Avionics fault,Major,PRT-102,Closed,STA-F
+DEF-4063,2026-05-06,T-05,Landing-gear wear,Minor,PRT-104,Open,STA-K
+DEF-4064,2026-06-07,T-18,Cabin system fault,Major,PRT-108,Open,STA-L
+DEF-4065,2026-03-14,T-15,Avionics fault,Major,PRT-102,Open,STA-C
+DEF-4066,2026-04-15,T-16,Structural crack check,Major,PRT-107,Open,STA-L
+DEF-4067,2026-05-20,T-16,Landing-gear wear,Major,PRT-104,Open,STA-C
+DEF-4068,2026-04-22,T-11,Structural crack check,Minor,PRT-107,In progress,STA-H
+DEF-4069,2026-06-03,T-12,APU fault,Major,PRT-106,Open,STA-K
+DEF-4070,2026-01-22,T-12,Hydraulic leak,Critical,PRT-101,In progress,STA-B
+DEF-4071,2026-02-02,T-17,Structural crack check,Major,PRT-107,Open,STA-L
+DEF-4072,2026-06-12,T-14,Engine vibration,Major,PRT-103,In progress,STA-H
+DEF-4073,2026-03-14,T-17,Landing-gear wear,Major,PRT-104,In progress,STA-I
+DEF-4074,2026-04-13,T-02,Cabin system fault,Major,PRT-108,In progress,STA-I
+DEF-4075,2026-06-16,T-09,Fuel system fault,Minor,PRT-105,Open,STA-F
+DEF-4076,2026-02-19,T-07,Fuel system fault,Minor,PRT-105,Open,STA-A
+DEF-4077,2026-01-13,T-13,APU fault,Major,PRT-106,In progress,STA-B
+DEF-4078,2026-04-20,T-01,Hydraulic leak,Major,PRT-101,Open,STA-I
+DEF-4079,2026-06-22,T-18,APU fault,Minor,PRT-106,Open,STA-D
+DEF-4080,2026-02-04,T-02,Structural crack check,Minor,PRT-107,Open,STA-A
+DEF-4081,2026-06-01,T-14,Avionics fault,Minor,PRT-102,In progress,STA-C
+DEF-4082,2026-02-14,T-10,Cabin system fault,Minor,PRT-108,Open,STA-F
+DEF-4083,2026-05-02,T-01,APU fault,Major,PRT-106,Closed,STA-J
+DEF-4084,2026-04-19,T-17,Hydraulic leak,Minor,PRT-101,Closed,STA-H
+DEF-4085,2026-05-19,T-03,Hydraulic leak,Minor,PRT-101,Open,STA-H
+DEF-4086,2026-04-07,T-14,Avionics fault,Critical,PRT-102,Open,STA-K
+DEF-4087,2026-06-22,T-01,APU fault,Critical,PRT-106,Open,STA-B
+DEF-4088,2026-01-09,T-07,Avionics fault,Critical,PRT-102,Open,STA-H
+DEF-4089,2026-03-25,T-24,Engine vibration,Minor,PRT-103,Open,STA-L
+DEF-4090,2026-06-16,T-03,Cabin system fault,Minor,PRT-108,Closed,STA-K
+DEF-4091,2026-01-02,T-09,Hydraulic leak,Minor,PRT-101,Open,STA-K
+DEF-4092,2026-03-24,T-22,Avionics fault,Major,PRT-102,Open,STA-H
+DEF-4093,2026-05-24,T-20,Hydraulic leak,Major,PRT-101,Closed,STA-H
+DEF-4094,2026-01-12,T-22,Engine vibration,Critical,PRT-103,Open,STA-K
+DEF-4095,2026-04-09,T-14,Structural crack check,Major,PRT-107,In progress,STA-E
+DEF-4096,2026-06-23,T-09,Hydraulic leak,Minor,PRT-101,In progress,STA-J
+DEF-4097,2026-05-27,T-24,Hydraulic leak,Minor,PRT-101,In progress,STA-J
+DEF-4098,2026-06-13,T-14,Landing-gear wear,Major,PRT-104,Open,STA-H
+DEF-4099,2026-03-14,T-10,Hydraulic leak,Major,PRT-101,Open,STA-J
+DEF-4100,2026-05-05,T-02,Cabin system fault,Minor,PRT-108,In progress,STA-I
+DEF-4101,2026-01-18,T-22,Structural crack check,Major,PRT-107,Closed,STA-G
+DEF-4102,2026-01-22,T-07,Landing-gear wear,Major,PRT-104,Closed,STA-H
+DEF-4103,2026-05-25,T-23,Landing-gear wear,Minor,PRT-104,Open,STA-G
+DEF-4104,2026-03-25,T-15,Avionics fault,Major,PRT-102,Open,STA-D
+DEF-4105,2026-05-11,T-13,Cabin system fault,Minor,PRT-108,Closed,STA-I
+DEF-4106,2026-02-03,T-19,Landing-gear wear,Major,PRT-104,Open,STA-L
+DEF-4107,2026-03-13,T-10,Fuel system fault,Major,PRT-105,Open,STA-D
+DEF-4108,2026-01-12,T-02,Structural crack check,Major,PRT-107,Closed,STA-B
+DEF-4109,2026-03-09,T-05,Fuel system fault,Major,PRT-105,Open,STA-B
+DEF-4110,2026-05-16,T-02,Landing-gear wear,Minor,PRT-104,Open,STA-E
+DEF-4111,2026-04-25,T-09,APU fault,Critical,PRT-106,Open,STA-E
+DEF-4112,2026-02-13,T-02,Fuel system fault,Major,PRT-105,Open,STA-A
+DEF-4113,2026-06-15,T-02,Hydraulic leak,Major,PRT-101,Closed,STA-B
+DEF-4114,2026-06-03,T-20,APU fault,Minor,PRT-106,In progress,STA-F
+DEF-4115,2026-06-17,T-19,Landing-gear wear,Minor,PRT-104,Closed,STA-C
+DEF-4116,2026-02-24,T-15,Engine vibration,Major,PRT-103,Open,STA-C
+DEF-4117,2026-01-18,T-02,Cabin system fault,Minor,PRT-108,Open,STA-A
+DEF-4118,2026-02-11,T-09,Structural crack check,Critical,PRT-107,Open,STA-D
+DEF-4119,2026-04-25,T-22,Cabin system fault,Major,PRT-108,Open,STA-H
+DEF-4120,2026-01-12,T-11,Fuel system fault,Major,PRT-105,Closed,STA-G
+DEF-4121,2026-02-22,T-06,Structural crack check,Major,PRT-107,Open,STA-H
+DEF-4122,2026-02-27,T-23,Landing-gear wear,Minor,PRT-104,Open,STA-B
+DEF-4123,2026-02-25,T-20,Fuel system fault,Minor,PRT-105,Closed,STA-B
+DEF-4124,2026-04-11,T-13,Hydraulic leak,Minor,PRT-101,In progress,STA-D
+DEF-4125,2026-02-11,T-16,Avionics fault,Minor,PRT-102,Open,STA-L
+DEF-4126,2026-05-05,T-02,Engine vibration,Minor,PRT-103,Closed,STA-C
+DEF-4127,2026-02-01,T-09,APU fault,Major,PRT-106,In progress,STA-J
+DEF-4128,2026-03-16,T-10,Fuel system fault,Minor,PRT-105,Open,STA-F
+DEF-4129,2026-05-02,T-15,Structural crack check,Critical,PRT-107,Open,STA-I
+DEF-4130,2026-02-12,T-16,Cabin system fault,Critical,PRT-108,Closed,STA-E
+DEF-4131,2026-03-14,T-08,Landing-gear wear,Critical,PRT-104,Open,STA-A
+DEF-4132,2026-06-01,T-24,Cabin system fault,Critical,PRT-108,Closed,STA-I
+DEF-4133,2026-05-10,T-11,Engine vibration,Major,PRT-103,Open,STA-F
+DEF-4134,2026-02-09,T-14,Hydraulic leak,Minor,PRT-101,Open,STA-C
+DEF-4135,2026-02-20,T-06,Landing-gear wear,Minor,PRT-104,Open,STA-B
+DEF-4136,2026-02-07,T-20,Structural crack check,Minor,PRT-107,Open,STA-J
+DEF-4137,2026-02-01,T-22,Landing-gear wear,Major,PRT-104,Open,STA-L
+DEF-4138,2026-01-17,T-24,APU fault,Minor,PRT-106,In progress,STA-F
+DEF-4139,2026-04-25,T-10,Structural crack check,Critical,PRT-107,Closed,STA-C
+DEF-4140,2026-05-27,T-22,Cabin system fault,Major,PRT-108,In progress,STA-A
+DEF-4141,2026-01-12,T-06,Fuel system fault,Major,PRT-105,Closed,STA-I
+DEF-4142,2026-02-27,T-03,Avionics fault,Major,PRT-102,In progress,STA-L
+DEF-4143,2026-01-24,T-13,Hydraulic leak,Major,PRT-101,Closed,STA-H
+DEF-4144,2026-05-05,T-17,Hydraulic leak,Major,PRT-101,Open,STA-D
+DEF-4145,2026-02-04,T-03,Landing-gear wear,Minor,PRT-104,In progress,STA-E
+DEF-4146,2026-06-24,T-18,Hydraulic leak,Critical,PRT-101,Open,STA-E
+DEF-4147,2026-06-15,T-01,Structural crack check,Major,PRT-107,Open,STA-F
+DEF-4148,2026-01-15,T-04,Engine vibration,Critical,PRT-103,Closed,STA-J
+DEF-4149,2026-01-13,T-17,Cabin system fault,Critical,PRT-108,Open,STA-I
+DEF-4150,2026-02-22,T-19,Landing-gear wear,Minor,PRT-104,Closed,STA-L
+DEF-4151,2026-01-21,T-13,Engine vibration,Minor,PRT-103,Closed,STA-L
+DEF-4152,2026-01-25,T-14,Hydraulic leak,Major,PRT-101,In progress,STA-F
+DEF-4153,2026-06-14,T-13,Landing-gear wear,Minor,PRT-104,In progress,STA-G
+DEF-4154,2026-02-22,T-18,Hydraulic leak,Major,PRT-101,In progress,STA-D
+DEF-4155,2026-05-06,T-14,Hydraulic leak,Major,PRT-101,Open,STA-F
+DEF-4156,2026-01-08,T-14,Landing-gear wear,Major,PRT-104,Open,STA-G
+DEF-4157,2026-01-02,T-13,Structural crack check,Minor,PRT-107,In progress,STA-K
+DEF-4158,2026-01-20,T-20,Cabin system fault,Minor,PRT-108,Open,STA-E
+DEF-4159,2026-01-10,T-04,Hydraulic leak,Major,PRT-101,Open,STA-E

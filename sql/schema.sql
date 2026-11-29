@@ -1,0 +1,7 @@
+-- PostgreSQL schema (ingest.py adapts types for the SQLite fallback).
+CREATE TABLE IF NOT EXISTS stations (station_id TEXT PRIMARY KEY, region TEXT, hub_type TEXT, gates INTEGER, maintenance_capability TEXT);
+CREATE TABLE IF NOT EXISTS fleet_readiness (tail_id TEXT PRIMARY KEY, fleet_type TEXT, base_station TEXT REFERENCES stations(station_id), readiness_pct NUMERIC(10,2), status TEXT, cycles_since_check INTEGER);
+CREATE TABLE IF NOT EXISTS maintenance_records (maintenance_id TEXT PRIMARY KEY, record_date DATE, tail_id TEXT REFERENCES fleet_readiness(tail_id), maintenance_type TEXT, station_id TEXT REFERENCES stations(station_id), status TEXT, overdue TEXT, hours_required INTEGER);
+CREATE TABLE IF NOT EXISTS defects (defect_id TEXT PRIMARY KEY, report_date DATE, tail_id TEXT REFERENCES fleet_readiness(tail_id), defect_type TEXT, severity TEXT, required_part TEXT, status TEXT, station_id TEXT REFERENCES stations(station_id));
+CREATE TABLE IF NOT EXISTS parts_inventory (part_id TEXT, part_name TEXT, station_id TEXT REFERENCES stations(station_id), on_hand INTEGER, reorder_level INTEGER, lead_time_days INTEGER, unit_cost_usd NUMERIC(10,2), PRIMARY KEY (part_id, station_id));
+CREATE TABLE IF NOT EXISTS aog_events (aog_id TEXT PRIMARY KEY, event_date DATE, tail_id TEXT REFERENCES fleet_readiness(tail_id), station_id TEXT REFERENCES stations(station_id), cause TEXT, grounded_hours NUMERIC(10,2), status TEXT);

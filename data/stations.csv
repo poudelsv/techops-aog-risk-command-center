@@ -1,0 +1,13 @@
+station_id,region,hub_type,gates,maintenance_capability
+STA-A,Northeast,Hub,42,Heavy
+STA-B,Southeast,Hub,38,Heavy
+STA-C,Midwest,Hub,35,Heavy
+STA-D,Southwest,Focus,22,Line
+STA-E,West,Hub,40,Heavy
+STA-F,Midwest,Spoke,12,Line
+STA-G,Southeast,Spoke,10,Line
+STA-H,Northeast,Focus,18,Line
+STA-I,West,Spoke,9,None
+STA-J,Southwest,Spoke,11,Line
+STA-K,Midwest,Focus,16,Line
+STA-L,West,Spoke,8,None

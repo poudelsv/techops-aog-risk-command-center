@@ -1,0 +1,97 @@
+part_id,part_name,station_id,on_hand,reorder_level,lead_time_days,unit_cost_usd
+PRT-101,Hydraulic pump,STA-A,2,4,3,2772
+PRT-101,Hydraulic pump,STA-B,0,4,9,5197
+PRT-101,Hydraulic pump,STA-C,0,3,10,9546
+PRT-101,Hydraulic pump,STA-D,1,3,2,9182
+PRT-101,Hydraulic pump,STA-E,1,3,7,10259
+PRT-101,Hydraulic pump,STA-F,2,3,4,2239
+PRT-101,Hydraulic pump,STA-G,5,4,5,8240
+PRT-101,Hydraulic pump,STA-H,4,4,10,4430
+PRT-101,Hydraulic pump,STA-I,5,3,4,9787
+PRT-101,Hydraulic pump,STA-J,5,3,8,9778
+PRT-101,Hydraulic pump,STA-K,2,4,8,8483
+PRT-101,Hydraulic pump,STA-L,6,3,1,4769
+PRT-102,Avionics module,STA-A,2,2,4,9195
+PRT-102,Avionics module,STA-B,4,3,10,7295
+PRT-102,Avionics module,STA-C,0,3,3,4708
+PRT-102,Avionics module,STA-D,2,4,6,8851
+PRT-102,Avionics module,STA-E,2,3,4,5641
+PRT-102,Avionics module,STA-F,0,2,3,9829
+PRT-102,Avionics module,STA-G,0,4,14,6501
+PRT-102,Avionics module,STA-H,3,4,1,9270
+PRT-102,Avionics module,STA-I,3,3,6,2589
+PRT-102,Avionics module,STA-J,4,2,11,3331
+PRT-102,Avionics module,STA-K,3,3,11,6574
+PRT-102,Avionics module,STA-L,1,4,4,10897
+PRT-103,Engine sensor,STA-A,4,3,14,9283
+PRT-103,Engine sensor,STA-B,0,4,14,8586
+PRT-103,Engine sensor,STA-C,2,4,12,11156
+PRT-103,Engine sensor,STA-D,5,2,7,2493
+PRT-103,Engine sensor,STA-E,0,3,13,9810
+PRT-103,Engine sensor,STA-F,4,2,8,7312
+PRT-103,Engine sensor,STA-G,4,2,7,5376
+PRT-103,Engine sensor,STA-H,6,4,10,2619
+PRT-103,Engine sensor,STA-I,3,3,12,8302
+PRT-103,Engine sensor,STA-J,2,4,6,5599
+PRT-103,Engine sensor,STA-K,2,3,9,9898
+PRT-103,Engine sensor,STA-L,4,3,11,6075
+PRT-104,Landing-gear actuator,STA-A,0,4,14,8984
+PRT-104,Landing-gear actuator,STA-B,3,3,5,3818
+PRT-104,Landing-gear actuator,STA-C,4,3,13,3175
+PRT-104,Landing-gear actuator,STA-D,3,4,7,10328
+PRT-104,Landing-gear actuator,STA-E,1,2,14,6208
+PRT-104,Landing-gear actuator,STA-F,2,4,14,4775
+PRT-104,Landing-gear actuator,STA-G,2,2,7,975
+PRT-104,Landing-gear actuator,STA-H,0,2,5,10055
+PRT-104,Landing-gear actuator,STA-I,3,3,9,5918
+PRT-104,Landing-gear actuator,STA-J,4,4,7,9277
+PRT-104,Landing-gear actuator,STA-K,6,4,12,7846
+PRT-104,Landing-gear actuator,STA-L,3,3,6,1467
+PRT-105,Fuel valve,STA-A,4,4,6,8223
+PRT-105,Fuel valve,STA-B,0,4,2,9405
+PRT-105,Fuel valve,STA-C,1,2,7,6934
+PRT-105,Fuel valve,STA-D,4,3,11,9996
+PRT-105,Fuel valve,STA-E,4,2,4,7701
+PRT-105,Fuel valve,STA-F,3,3,8,11033
+PRT-105,Fuel valve,STA-G,4,3,12,9485
+PRT-105,Fuel valve,STA-H,5,2,3,6742
+PRT-105,Fuel valve,STA-I,2,3,2,5889
+PRT-105,Fuel valve,STA-J,4,2,2,11546
+PRT-105,Fuel valve,STA-K,2,4,6,9137
+PRT-105,Fuel valve,STA-L,3,4,3,9386
+PRT-106,APU starter,STA-A,2,4,4,9072
+PRT-106,APU starter,STA-B,1,3,3,1785
+PRT-106,APU starter,STA-C,5,4,10,2546
+PRT-106,APU starter,STA-D,2,4,11,11228
+PRT-106,APU starter,STA-E,5,2,12,7540
+PRT-106,APU starter,STA-F,0,2,5,9859
+PRT-106,APU starter,STA-G,0,3,7,2413
+PRT-106,APU starter,STA-H,4,2,11,1283
+PRT-106,APU starter,STA-I,1,2,8,9864
+PRT-106,APU starter,STA-J,4,3,14,11397
+PRT-106,APU starter,STA-K,4,4,3,10212
+PRT-106,APU starter,STA-L,1,3,10,2790
+PRT-107,Brake assembly,STA-A,1,2,9,9147
+PRT-107,Brake assembly,STA-B,0,2,2,2047
+PRT-107,Brake assembly,STA-C,1,4,8,8459
+PRT-107,Brake assembly,STA-D,4,3,13,1817
+PRT-107,Brake assembly,STA-E,5,2,11,10283
+PRT-107,Brake assembly,STA-F,2,2,12,4703
+PRT-107,Brake assembly,STA-G,2,3,3,1338
+PRT-107,Brake assembly,STA-H,2,4,2,10339
+PRT-107,Brake assembly,STA-I,0,3,4,8170
+PRT-107,Brake assembly,STA-J,4,3,1,1695
+PRT-107,Brake assembly,STA-K,1,3,10,1519
+PRT-107,Brake assembly,STA-L,3,2,10,4704
+PRT-108,Cabin door seal,STA-A,1,2,1,3411
+PRT-108,Cabin door seal,STA-B,4,2,6,900
+PRT-108,Cabin door seal,STA-C,6,3,5,7654
+PRT-108,Cabin door seal,STA-D,4,3,8,1906
+PRT-108,Cabin door seal,STA-E,1,4,7,11857
+PRT-108,Cabin door seal,STA-F,5,4,4,7574
+PRT-108,Cabin door seal,STA-G,2,3,12,8736
+PRT-108,Cabin door seal,STA-H,0,2,2,3642
+PRT-108,Cabin door seal,STA-I,1,3,7,3856
+PRT-108,Cabin door seal,STA-J,0,3,7,10000
+PRT-108,Cabin door seal,STA-K,2,2,6,9544
+PRT-108,Cabin door seal,STA-L,6,3,6,7405

@@ -1,0 +1,11 @@
+{
+  "total_alerts": 74,
+  "high_severity": 27,
+  "medium_severity": 47,
+  "by_type": {
+    "CRITICAL_DEFECT_PART_STOCKOUT": 4,
+    "OVERDUE_MAINTENANCE_AOG_TAIL": 23,
+    "PART_BELOW_REORDER_OPEN_DEMAND": 37,
+    "STATION_CONCENTRATION": 10
+  }
+}

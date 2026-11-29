@@ -1,0 +1,17 @@
+{
+  "tails_scored": 24,
+  "high_risk_tails": 8,
+  "medium_risk_tails": 7,
+  "low_risk_tails": 9,
+  "mean_risk_score": 45.0,
+  "highest_risk_tail": "T-07",
+  "highest_station": "STA-A",
+  "weights": {
+    "critical": 0.35,
+    "overdue": 0.25,
+    "stockout": 0.2,
+    "readiness": 0.1,
+    "history": 0.1
+  },
+  "method": "transparent weighted factors (see module docstring); not a Palantir formula"
+}
