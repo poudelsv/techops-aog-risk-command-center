@@ -1,0 +1,2 @@
+snapshot_date,tail_id,station_id,aog_risk_score,risk_band,cause,grounded_hours,synthetic
+2026-11-30,T-18,STA-E,36.9,Medium,Part stockout,45.5,yes
