@@ -1,0 +1,2 @@
+snapshot_date,tail_id,station_id,aog_risk_score,risk_band,cause,grounded_hours,synthetic
+2026-11-30,T-06,STA-A,19.9,Low,Defect awaiting maintenance slot,38.9,yes
