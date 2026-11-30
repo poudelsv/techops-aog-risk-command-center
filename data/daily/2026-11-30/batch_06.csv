@@ -1,0 +1,2 @@
+snapshot_date,tail_id,station_id,aog_risk_score,risk_band,cause,grounded_hours,synthetic
+2026-11-30,T-24,STA-K,10.0,Low,Part stockout,4.0,yes
