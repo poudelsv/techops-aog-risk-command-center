@@ -1,0 +1,2 @@
+snapshot_date,tail_id,station_id,aog_risk_score,risk_band,cause,grounded_hours,synthetic
+2026-11-30,T-02,STA-G,36.1,Medium,Maintenance overrun,15.8,yes
