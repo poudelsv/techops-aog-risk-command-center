@@ -1,0 +1,2 @@
+snapshot_date,tail_id,station_id,aog_risk_score,risk_band,cause,grounded_hours,synthetic
+2026-12-02,T-09,STA-C,22.1,Low,Crew/ops constraint,30.4,yes
