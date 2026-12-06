@@ -10,3 +10,10 @@
 -- Parts Below Reorder = COUNTROWS(FILTER(parts_inventory, parts_inventory[on_hand] < parts_inventory[reorder_level]))
 -- Stockout Rate = DIVIDE(COUNTROWS(FILTER(parts_inventory, parts_inventory[on_hand] = 0)), COUNTROWS(parts_inventory))
 -- Station Avg Risk = AVERAGE(station_risk[avg_risk_score])
+
+-- Added 2026-12-06: grounded hours for one cause, for the cause-level cards.
+Grounded Hours weather =
+CALCULATE (
+    SUM ( AOG[grounded_hours] ),
+    AOG[cause] = "Weather"
+)
