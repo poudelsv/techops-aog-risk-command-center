@@ -17,3 +17,10 @@ CALCULATE (
     SUM ( AOG[grounded_hours] ),
     AOG[cause] = "Weather"
 )
+
+-- Added 2026-12-08: grounded hours for one station.
+Grounded Hours STA-B =
+CALCULATE (
+    SUM ( AOG[grounded_hours] ),
+    AOG[station_id] = "STA-B"
+)
