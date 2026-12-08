@@ -37,3 +37,9 @@ GROUP BY station_id ORDER BY overdue_records DESC;
 SELECT station_id, COUNT(*) AS parts_below_reorder
 FROM parts_inventory WHERE on_hand < reorder_level
 GROUP BY station_id ORDER BY parts_below_reorder DESC;
+-- STA-J — AOG causes (added 2026-12-08)
+-- STA-J: grounded hours by cause.
+SELECT cause, COUNT(*) AS events,
+  ROUND(SUM(grounded_hours), 1) AS grounded_hours
+FROM aog_events WHERE station_id = 'STA-J'
+GROUP BY cause ORDER BY grounded_hours DESC;
