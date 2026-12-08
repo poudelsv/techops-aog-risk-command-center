@@ -18,10 +18,9 @@ CALCULATE (
     AOG[cause] = "Weather"
 )
 
--- Added 2026-12-08: open defects of one type.
-Open Defects Avionics fault =
+-- Added 2026-12-08: grounded hours for one station.
+Grounded Hours STA-I =
 CALCULATE (
-    COUNTROWS ( Defects ),
-    Defects[defect_type] = "Avionics fault",
-    Defects[status] = "Open"
+    SUM ( AOG[grounded_hours] ),
+    AOG[station_id] = "STA-I"
 )
