@@ -18,9 +18,10 @@ CALCULATE (
     AOG[cause] = "Weather"
 )
 
--- Added 2026-12-08: grounded hours for one station.
-Grounded Hours STA-I =
+-- Added 2026-12-08: open defects of one type.
+Open Defects Structural crack check =
 CALCULATE (
-    SUM ( AOG[grounded_hours] ),
-    AOG[station_id] = "STA-I"
+    COUNTROWS ( Defects ),
+    Defects[defect_type] = "Structural crack check",
+    Defects[status] = "Open"
 )
