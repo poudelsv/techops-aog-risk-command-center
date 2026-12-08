@@ -120,3 +120,32 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def score_breakdown(tail_id, defects, maintenance, parts, readiness, aog_history):
+    """Per-factor contribution to a tail's score, for explainability.
+
+    Returns the five factor values (0-1 each) and the weighted score,
+    so a reviewer can see *why* a tail scored High instead of just the
+    number. Factor definitions match the module docstring weights.
+    """
+    crit = min(3, sum(1 for d in defects
+                      if d["tail_id"] == tail_id and d["severity"] == "Critical"
+                      and d["status"] == "Open")) / 3
+    overdue = 1.0 if any(m["tail_id"] == tail_id and m["overdue"] == "Yes"
+                         for m in maintenance) else 0.0
+    stockout = 0.0
+    for d in defects:
+        if d["tail_id"] != tail_id or d["status"] != "Open":
+            continue
+        p = next((x for x in parts if x["part_id"] == d.get("required_part")
+                  and x["station_id"] == d["station_id"]), None)
+        if p is not None and int(p["on_hand"]) <= 0:
+            stockout = 1.0
+    readiness_factor = (100 - float(readiness.get(tail_id, 100))) / 100
+    history = min(3, aog_history.get(tail_id, 0)) / 3
+    factors = {"critical": crit, "overdue": overdue, "stockout": stockout,
+               "readiness": readiness_factor, "history": history}
+    score = round(100 * sum(W[k] * v for k, v in factors.items()), 1)
+    return {"tail_id": tail_id, "factors": factors,
+            "score": score, "band": band(score)}
