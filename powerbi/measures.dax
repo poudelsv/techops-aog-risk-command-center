@@ -26,9 +26,10 @@ CALCULATE (
     Defects[status] = "Open"
 )
 
--- Added 2026-12-10: grounded hours for one station.
-Grounded Hours STA-H =
+-- Added 2026-12-10: open defects of one type.
+Open Defects Landing-gear wear =
 CALCULATE (
-    SUM ( AOG[grounded_hours] ),
-    AOG[station_id] = "STA-H"
+    COUNTROWS ( Defects ),
+    Defects[defect_type] = "Landing-gear wear",
+    Defects[status] = "Open"
 )
