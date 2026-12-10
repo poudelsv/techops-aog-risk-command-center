@@ -43,3 +43,9 @@ SELECT cause, COUNT(*) AS events,
   ROUND(SUM(grounded_hours), 1) AS grounded_hours
 FROM aog_events WHERE station_id = 'STA-J'
 GROUP BY cause ORDER BY grounded_hours DESC;
+-- STA-E — AOG causes (added 2026-12-10)
+-- STA-E: grounded hours by cause.
+SELECT cause, COUNT(*) AS events,
+  ROUND(SUM(grounded_hours), 1) AS grounded_hours
+FROM aog_events WHERE station_id = 'STA-E'
+GROUP BY cause ORDER BY grounded_hours DESC;
