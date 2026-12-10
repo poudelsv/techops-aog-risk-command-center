@@ -27,9 +27,9 @@ CALCULATE (
 )
 
 -- Added 2026-12-10: open defects of one type.
-Open Defects Landing-gear wear =
+Open Defects Hydraulic leak =
 CALCULATE (
     COUNTROWS ( Defects ),
-    Defects[defect_type] = "Landing-gear wear",
+    Defects[defect_type] = "Hydraulic leak",
     Defects[status] = "Open"
 )
