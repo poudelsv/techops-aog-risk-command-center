@@ -26,10 +26,9 @@ CALCULATE (
     Defects[status] = "Open"
 )
 
--- Added 2026-12-10: open defects of one type.
-Open Defects Engine vibration =
+-- Added 2026-12-10: grounded hours for one station.
+Grounded Hours STA-J =
 CALCULATE (
-    COUNTROWS ( Defects ),
-    Defects[defect_type] = "Engine vibration",
-    Defects[status] = "Open"
+    SUM ( AOG[grounded_hours] ),
+    AOG[station_id] = "STA-J"
 )
