@@ -25,3 +25,11 @@ CALCULATE (
     Defects[defect_type] = "Structural crack check",
     Defects[status] = "Open"
 )
+
+-- Added 2026-12-10: open defects of one type.
+Open Defects Engine vibration =
+CALCULATE (
+    COUNTROWS ( Defects ),
+    Defects[defect_type] = "Engine vibration",
+    Defects[status] = "Open"
+)
