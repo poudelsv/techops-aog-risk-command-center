@@ -27,8 +27,8 @@ CALCULATE (
 )
 
 -- Added 2026-12-10: grounded hours for one station.
-Grounded Hours STA-J =
+Grounded Hours STA-H =
 CALCULATE (
     SUM ( AOG[grounded_hours] ),
-    AOG[station_id] = "STA-J"
+    AOG[station_id] = "STA-H"
 )
