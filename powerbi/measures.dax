@@ -34,9 +34,10 @@ CALCULATE (
     Defects[status] = "Open"
 )
 
--- Added 2026-12-12: grounded hours for one station.
-Grounded Hours STA-D =
+-- Added 2026-12-12: open defects of one type.
+Open Defects Cabin system fault =
 CALCULATE (
-    SUM ( AOG[grounded_hours] ),
-    AOG[station_id] = "STA-D"
+    COUNTROWS ( Defects ),
+    Defects[defect_type] = "Cabin system fault",
+    Defects[status] = "Open"
 )
