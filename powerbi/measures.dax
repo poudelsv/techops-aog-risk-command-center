@@ -33,3 +33,10 @@ CALCULATE (
     Defects[defect_type] = "Hydraulic leak",
     Defects[status] = "Open"
 )
+
+-- Added 2026-12-12: grounded hours for one station.
+Grounded Hours STA-A =
+CALCULATE (
+    SUM ( AOG[grounded_hours] ),
+    AOG[station_id] = "STA-A"
+)
