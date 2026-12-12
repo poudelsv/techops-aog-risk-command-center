@@ -34,9 +34,10 @@ CALCULATE (
     Defects[status] = "Open"
 )
 
--- Added 2026-12-12: grounded hours for one station.
-Grounded Hours STA-A =
+-- Added 2026-12-12: open defects of one type.
+Open Defects APU fault =
 CALCULATE (
-    SUM ( AOG[grounded_hours] ),
-    AOG[station_id] = "STA-A"
+    COUNTROWS ( Defects ),
+    Defects[defect_type] = "APU fault",
+    Defects[status] = "Open"
 )
