@@ -49,9 +49,9 @@ SELECT tail_id, COUNT(*) AS events,
   ROUND(SUM(grounded_hours), 1) AS grounded_hours
 FROM aog_events WHERE station_id = 'STA-H'
 GROUP BY tail_id ORDER BY grounded_hours DESC;
--- STA-K — AOG causes (added 2026-12-12)
--- STA-K: grounded hours by cause.
-SELECT cause, COUNT(*) AS events,
+-- STA-A — monthly trend (added 2026-12-12)
+-- STA-A: monthly AOG trend.
+SELECT substr(event_date, 1, 7) AS month, COUNT(*) AS events,
   ROUND(SUM(grounded_hours), 1) AS grounded_hours
-FROM aog_events WHERE station_id = 'STA-K'
-GROUP BY cause ORDER BY grounded_hours DESC;
+FROM aog_events WHERE station_id = 'STA-A'
+GROUP BY month ORDER BY month;
