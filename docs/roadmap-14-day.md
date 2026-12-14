@@ -1,5 +1,12 @@
 # TechOps AOG Risk Command Center — 14-day milestone plan
 
+> **Status: COMPLETE (Dec 13, 2026).** All seven milestone steps landed
+> and the demo was verified end-to-end ahead of the Dec 17 demo day:
+> `streamlit run demo/app.py` starts cleanly and all five pages render
+> without errors (24 tails scored, 8 High, 999.4 grounded hours,
+> highest-risk tail T-07 at 78.1, 49 of 96 parts rows below reorder).
+> Sessions 6–7 were pulled forward and landed together on Dec 13.
+
 Dec 4–17, 2026. Goal: turn the repo from a working pipeline plus
 analysis into a **workable project with a live demo** — a Streamlit app
 a recruiter can run and click through, where every number on screen is
@@ -99,9 +106,6 @@ Troubleshooting:
 
 ## After Dec 17: what is next
 
-Once this project is demoable end-to-end, the next repo to bring up to
-the same bar is picked from the portfolio atlas
-(`portfolio-atlas` repo): the most plausible next project is the one
-whose data and story are closest to done and whose demo would add a
-different skill to the set — judged after this milestone lands, not
-before.
+Done: this project is demoable end-to-end as of Dec 13, 2026. The next
+project (airline-outage-snowflake) was chosen from the existing GitHub
+repos and starts its own daily publishing run on Dec 14, 2026.
