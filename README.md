@@ -27,7 +27,7 @@ data/*.csv ──> src/ingest.py ──> PostgreSQL (or SQLite fallback)
                      ├─> src/report.py       analysis/summary_report.md
                      └─> scripts/build_workbook.py ──> excel/*.xlsx
 powerbi/ + tableau/ ──> dashboard definitions (DAX / calculated fields)
-scripts/daily_contribution_api.py ──> daily synthetic batches (see below)
+demo/ ──> Streamlit demo (5 pages, numbers computed from data/*.csv)
 ```
 
 ## Findings (synthetic replication, Jan–Jun 2026 sample period)
@@ -71,6 +71,32 @@ Outputs land in `analysis/` (`risk_scores.csv`, `station_risk.csv`,
 `alerts.csv`, `risk_model.json`, `alerts.json`, `summary_report.md`,
 `aog_risk.sqlite`) and `excel/TechOps_AOG_Risk_Command_Center.xlsx`.
 
+## Demo (Streamlit)
+
+The command center is clickable in a browser. From the repo root:
+
+```bash
+pip install -r demo/requirements.txt
+streamlit run demo/app.py
+```
+
+Five pages, every number computed from the synthetic sample CSVs in
+`data/` at render time (the only fixed numbers are the documented model
+weights and bands):
+
+| Page | Shows |
+| --- | --- |
+| Fleet risk board | All 24 tails scored and ranked by risk band (8 High), 999.4 grounded hours, 21 open critical defects |
+| Tail detail | One tail's score broken down by factor (highest-risk tail T-07 at 78.1), its open defects and AOG events |
+| Stations | Grounded hours, AOG events, open criticals and overdue work per station, plus grounded hours by cause |
+| Parts alerts | 49 of 96 parts rows below reorder level, open defects waiting on out-of-stock parts, reorder exposure |
+| Model explainer | The five weights, the bands, what moves a score, and a worked example computed live from the highest-risk tail |
+
+PROTOTYPE — all data is SYNTHETIC sample data, not real operational
+records. Verified end-to-end on Dec 13, 2026: the app starts headlessly
+and all five pages render without errors, with figures matching the
+pipeline outputs in `analysis/`.
+
 ## Stack
 
 Python, SQL, PostgreSQL (SQLite fallback for local runs), Excel (openpyxl),
@@ -80,13 +106,16 @@ modelled on a Palantir Foundry / AIP ontology (aircraft, station, defect,
 part, maintenance event as linked objects) — implemented here in plain
 Python/SQL as a prototype, with no Palantir platform dependency.
 
-## Daily automation
+## Project status
 
-`scripts/daily_contribution_api.py` — one run per day picks a random N (20–60)
-of small synthetic AOG risk snapshot batches under `data/daily/YYYY-MM-DD/`,
-one GitHub API commit per batch, plus a run-log commit. Idempotent per day.
-It never uses `git push` (not available from the build VM). No cron is created
-by this repo — scheduling is the owner's choice.
+Complete as of Dec 13, 2026 — pipeline, risk model, alerts, workbook,
+dashboard definitions, and the five-page Streamlit demo are all in place
+and verified. The demo was built session by session under
+`docs/roadmap-14-day.md` (Dec 4–17 plan, finished ahead of schedule),
+with daily meaningful-commit automation (`scripts/meaningful_daily.py`)
+landing one milestone step plus small analysis/docs commits per work
+session through Dec 13. No further daily automation runs against this
+repo.
 
 ## Disclaimer
 
